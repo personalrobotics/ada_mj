@@ -16,16 +16,16 @@ dependencies = [
     # enveloping side grasps (personalrobotics/sstsr#204).
     "sstsr==4.5.0",
     # Imported directly (CBiRRTConfig): the version ssrobot's planning extra pins.
-    "sscbirrt==3.16.0",
+    "sscbirrt==4.0.0",
     # Pinned by commit: the contracts and skills this app is proven against.
-    "ssrobot[mujoco,planning] @ git+https://github.com/personalrobotics/ssrobot@e1761b1ec61896652577c9ae44c07c5f4a11a282",
+    "ssrobot[mujoco,planning] @ git+https://github.com/personalrobotics/ssrobot@c012b5cea765e1f6f8ebce6e9bb5b6920490ad14",
     # With the hand declaration that the JACO2's opening does not establish a grasp
     # (personalrobotics/ssgrasping#47).
-    "ssgrasping[sstsr] @ git+https://github.com/personalrobotics/ssgrasping@cdab288c19ac82d12bf7c1a0aa332cf38a1b683a",
+    "ssgrasping[sstsr] @ git+https://github.com/personalrobotics/ssgrasping@0fa6778ac055f0fc2475f22b2549be38fca4dd51",
     # The bare-hand package, ada_assets.models, with where the JACO2's gripper joints
     # settle open and closed (ada_assets#49): ssrobot's reference pin for ADA, at the
     # ssrobot pinned above.
-    "ada-assets @ git+https://github.com/personalrobotics/ada_assets@0703586a91fd933b5b4ddf0257e804ab37002e75",
+    "ada-assets @ git+https://github.com/personalrobotics/ada_assets@fe6e46b26d2cac7943b08be549454e598b06f91e",
 ]
 
 [project.urls]
