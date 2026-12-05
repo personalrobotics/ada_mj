@@ -4,6 +4,8 @@
 
 - **Evidence** (`evidence/fresh-seeds`): on seeds 1000–1029, the enveloping grasp
   held 30 of 30 and the fingertip grasp 24 of 30.
+- **MuJoCo 4.0.1:** ada_mj runs on MuJoCo 4.0.1 and sscbirrt 4.0.0. The fresh seeds
+  give the same outcomes on every seed (`evidence/fresh-seeds-mujoco-4.0.1`).
 
 ada_mj moves onto ssrobot and ssgrasping.
 
