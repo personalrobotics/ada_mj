@@ -37,7 +37,7 @@ dev = [
 requires-dist = [
     { name = "ada-assets", git = "https://github.com/personalrobotics/ada_assets?rev=fe6e46b26d2cac7943b08be549454e598b06f91e" },
     { name = "sscbirrt", specifier = "==4.0.0" },
-    { name = "ssgrasping", extras = ["sstsr"], git = "https://github.com/personalrobotics/ssgrasping?rev=0fa6778ac055f0fc2475f22b2549be38fca4dd51" },
+    { name = "ssgrasping", extras = ["sstsr"], git = "https://github.com/personalrobotics/ssgrasping?rev=0fc4870a3b501273283606ce4cc135a6413dff0d" },
     { name = "ssrobot", extras = ["mujoco", "planning"], git = "https://github.com/personalrobotics/ssrobot?rev=c012b5cea765e1f6f8ebce6e9bb5b6920490ad14" },
     { name = "sstsr", specifier = "==4.5.0" },
 ]
@@ -676,7 +676,7 @@ ssik = [
 [[package]]
 name = "ssgrasping"
 version = "0.0.1"
-source = { git = "https://github.com/personalrobotics/ssgrasping?rev=0fa6778ac055f0fc2475f22b2549be38fca4dd51#0fa6778ac055f0fc2475f22b2549be38fca4dd51" }
+source = { git = "https://github.com/personalrobotics/ssgrasping?rev=0fc4870a3b501273283606ce4cc135a6413dff0d#0fc4870a3b501273283606ce4cc135a6413dff0d" }
 dependencies = [
     { name = "ssrobot" },
 ]

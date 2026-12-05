@@ -21,7 +21,7 @@ dependencies = [
     "ssrobot[mujoco,planning] @ git+https://github.com/personalrobotics/ssrobot@c012b5cea765e1f6f8ebce6e9bb5b6920490ad14",
     # With the hand declaration that the JACO2's opening does not establish a grasp
     # (personalrobotics/ssgrasping#47).
-    "ssgrasping[sstsr] @ git+https://github.com/personalrobotics/ssgrasping@0fa6778ac055f0fc2475f22b2549be38fca4dd51",
+    "ssgrasping[sstsr] @ git+https://github.com/personalrobotics/ssgrasping@0fc4870a3b501273283606ce4cc135a6413dff0d",
     # The bare-hand package, ada_assets.models, with where the JACO2's gripper joints
     # settle open and closed (ada_assets#49): ssrobot's reference pin for ADA, at the
     # ssrobot pinned above.
